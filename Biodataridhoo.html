@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Digital Ridho</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#001f4d,#005eff,#00bfff);
+      min-height:100vh;
+      overflow-x:hidden;
+      color:white;
+    }
+
+    /* ANIMASI BULAT */
+    .circle{
+      position:absolute;
+      border-radius:50%;
+      background:rgba(255,255,255,0.1);
+      animation:gerak 8s infinite alternate;
+    }
+
+    .circle1{
+      width:200px;
+      height:200px;
+      top:20px;
+      left:20px;
+    }
+
+    .circle2{
+      width:300px;
+      height:300px;
+      bottom:20px;
+      right:20px;
+    }
+
+    @keyframes gerak{
+      from{
+        transform:translateY(0px);
+      }
+      to{
+        transform:translateY(30px);
+      }
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      margin:40px auto;
+      background:rgba(255,255,255,0.12);
+      backdrop-filter:blur(12px);
+      border-radius:30px;
+      padding:30px;
+      box-shadow:0 0 25px rgba(0,0,0,0.4);
+      position:relative;
+      z-index:1;
+    }
+
+    /* HEADER */
+    .header{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .header h1{
+      font-size:45px;
+      font-weight:700;
+      letter-spacing:2px;
+      text-shadow:0 0 10px rgba(255,255,255,0.6);
+    }
+
+    .header p{
+      margin-top:10px;
+      font-size:18px;
+      color:#dbefff;
+    }
+
+    /* FOTO */
+    .foto{
+      display:flex;
+      justify-content:center;
+      margin:25px 0;
+    }
+
+    .foto img{
+      width:220px;
+      height:220px;
+      border-radius:50%;
+      object-fit:cover;
+      border:6px solid white;
+      box-shadow:0 0 25px rgba(255,255,255,0.7);
+      transition:0.5s;
+    }
+
+    .foto img:hover{
+      transform:scale(1.05) rotate(2deg);
+    }
+
+    /* CARD */
+    .card{
+      background:rgba(255,255,255,0.12);
+      border-radius:25px;
+      padding:25px;
+      margin-bottom:25px;
+      transition:0.4s;
+      box-shadow:0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 0 25px rgba(255,255,255,0.3);
+    }
+
+    .card h2{
+      margin-bottom:20px;
+      font-size:28px;
+      border-left:6px solid white;
+      padding-left:12px;
+    }
+
+    /* TABEL */
+    table{
+      width:100%;
+      border-collapse:collapse;
+    }
+
+    table td{
+      padding:12px;
+      font-size:16px;
+    }
+
+    table tr:nth-child(even){
+      background:rgba(255,255,255,0.05);
+      border-radius:10px;
+    }
+
+    /* TENTANG */
+    .tentang{
+      line-height:1.9;
+      text-align:justify;
+      font-size:16px;
+    }
+
+    /* MOTIVASI */
+    .motivasi{
+      text-align:center;
+      font-size:22px;
+      font-style:italic;
+      font-weight:600;
+      line-height:1.8;
+      color:#fff;
+      text-shadow:0 0 10px rgba(255,255,255,0.5);
+    }
+
+    /* FOOTER */
+    footer{
+      text-align:center;
+      margin-top:30px;
+      font-size:14px;
+      color:#dfefff;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+
+      .header h1{
+        font-size:32px;
+      }
+
+      .foto img{
+        width:170px;
+        height:170px;
+      }
+
+      .card h2{
+        font-size:22px;
+      }
+
+      table td{
+        display:block;
+        width:100%;
+        padding:8px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- BULAT ANIMASI -->
+  <div class="circle circle1"></div>
+  <div class="circle circle2"></div>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h1>BIODATA DIGITAL</h1>
+      <p>✨ ANDI MUH. RIDHO SYAMSUDDIN ✨</p>
+    </div>
+
+    <!-- FOTO PROFIL -->
+    <div class="foto">
+      <img src="ridho.jpg" alt="Foto Profil">
+    </div>
+
+    <!-- DATA DIRI -->
+    <div class="card">
+      <h2>📌 Data Diri</h2>
+
+      <table>
+        <tr>
+          <td><b>Nama</b></td>
+          <td>: ANDI MUH. RIDHO SYAMSUDDIN</td>
+        </tr>
+
+        <tr>
+          <td><b>Asal Sekolah</b></td>
+          <td>: SMKN 10 MAKASSAR</td>
+        </tr>
+
+        <tr>
+          <td><b>Kelas</b></td>
+          <td>: X TKJ 2</td>
+        </tr>
+
+        <tr>
+          <td><b>Cita-cita</b></td>
+          <td>: Cyber Security</td>
+        </tr>
+
+        <tr>
+          <td><b>TTL</b></td>
+          <td>: Makassar, 24 Agustus 2009</td>
+        </tr>
+
+        <tr>
+          <td><b>Alamat</b></td>
+          <td>: JL. PELITA RAYA 04</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- ORANG TUA -->
+    <div class="card">
+      <h2>👨‍👩‍👦 Data Orang Tua</h2>
+
+      <table>
+        <tr>
+          <td><b>Nama Ayah</b></td>
+          <td>: A. SYAMSUDDIN</td>
+        </tr>
+
+        <tr>
+          <td><b>TTL Ayah</b></td>
+          <td>: Bone, 15 November 1969</td>
+        </tr>
+
+        <tr>
+          <td><b>Nama Ibu</b></td>
+          <td>: Irmawati</td>
+        </tr>
+
+        <tr>
+          <td><b>TTL Ibu</b></td>
+          <td>: Makassar, 17 Mei 1972</td>
+        </tr>
+
+        <tr>
+          <td><b>Pekerjaan</b></td>
+          <td>: Wiraswasta</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- SAUDARA -->
+    <div class="card">
+      <h2>👦 Saudara</h2>
+
+      <table>
+        <tr>
+          <td><b>Adik</b></td>
+          <td>: MUH. RIFKY</td>
+        </tr>
+
+        <tr>
+          <td><b>Kakak</b></td>
+          <td>: Uliyana, Ali Akbar, Awie Setiawan</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- TENTANG -->
+    <div class="card">
+      <h2>💻 Tentang Saya</h2>
+
+      <p class="tentang">
+        Saya adalah siswa SMKN 10 Makassar jurusan Teknik Komputer dan Jaringan.
+        Saya memiliki minat besar dalam dunia teknologi, terutama Cyber Security,
+        jaringan komputer, dan perkembangan digital modern. Saya suka belajar
+        hal baru dan ingin menjadi seseorang yang sukses di bidang teknologi
+        serta membanggakan orang tua.
+      </p>
+    </div>
+
+    <!-- MOTIVASI -->
+    <div class="card">
+      <h2>🔥 Motivasi</h2>
+
+      <p class="motivasi">
+        "Jangan takut gagal, karena kegagalan adalah langkah menuju kesuksesan.
+        Terus belajar, berusaha, dan berdoa untuk masa depan yang lebih baik."
+      </p>
+    </div>
+
+    <footer>
+      © 2026 | Biodata Digital by ANDI MUH. RIDHO SYAMSUDDIN
+    </footer>
+
+  </div>
+
+</body>
+</html>
